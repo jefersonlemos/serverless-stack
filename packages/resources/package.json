@@ -61,7 +61,7 @@
     "@types/jest": "^26.0.7",
     "chalk": "^4.1.0",
     "cross-spawn": "^7.0.3",
-    "esbuild": "^0.8.31",
+    "esbuild": "^0.28.1",
     "eslint": "^7.16.0",
     "fs-extra": "^9.0.1",
     "jest": "^26.1.0",
